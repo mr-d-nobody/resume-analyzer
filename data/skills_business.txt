@@ -1,0 +1,7 @@
+communication|presentation|storytelling:5
+leadership|team management:5
+strategic planning|strategy:5
+business analysis|market analysis:4
+stakeholder management|client handling:4
+operations|process optimization:3
+finance|budgeting|cost analysis:3

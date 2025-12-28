@@ -1,0 +1,10 @@
+digital marketing|online marketing:5
+seo|search engine optimization:5
+content marketing|content creation|copywriting:4
+social media marketing|smm:4
+brand management|branding:4
+campaign management|marketing campaign:4
+market research|consumer research:3
+email marketing|crm:3
+analytics|marketing analytics|google analytics:3
+communication|presentation|storytelling:3

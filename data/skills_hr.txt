@@ -1,0 +1,10 @@
+recruitment|talent acquisition|hiring:5
+interviewing|candidate screening:5
+employee relations|people management:4
+hr policies|compliance:4
+performance management|appraisal:4
+training|learning and development|l&d:4
+onboarding|offboarding:3
+payroll|compensation|benefits:3
+communication|conflict resolution:3
+organizational development|culture:3

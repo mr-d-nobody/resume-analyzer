@@ -1,0 +1,10 @@
+ui design|ux design|ui/ux:5
+user research|usability testing:4
+wireframing|prototyping|mockups:4
+figma|adobe xd|sketch:4
+graphic design|visual design:4
+typography|color theory:3
+interaction design|ixd:3
+responsive design|mobile design:3
+creativity|creative thinking:3
+design systems|style guide:3

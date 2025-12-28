@@ -1,0 +1,10 @@
+financial analysis|financial modeling:5
+accounting|bookkeeping|ledger:5
+budgeting|forecasting:4
+investment analysis|portfolio management:4
+risk management|risk analysis:4
+excel|spreadsheets|financial reporting:4
+valuation|company valuation:3
+taxation|tax planning:3
+compliance|regulatory:3
+attention to detail|accuracy:3

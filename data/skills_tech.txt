@@ -1,0 +1,7 @@
+python|java|c++|javascript:3
+sql|database:3
+machine learning|ml|model|embedding|rag:5
+nlp|natural language|whisper:5
+data analysis|eda|data cleaning:4
+system design|architecture:4
+deep learning|neural:4
